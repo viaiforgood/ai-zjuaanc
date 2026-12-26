@@ -3,7 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import Footer from '../../../components/Footer.astro';
 ---
 
-<Layout title="确定性模型：判断在边缘，确定在核心 - ZJUAANC AI" description="NVIDIA Nemotron 3.5 Decision 刚刚发布，我们怎么用它守住执行边界。2026年12月26日（周六）美西 PST 17:30–18:30，Michael Huo 主讲。Zoom 线上全程免费。">
+<Layout title="确定性模型：判断在边缘，确定在核心 - ZJUAANC AI" description="NVIDIA Nemotron 3.5 Decision 发布后的边界与实操。2026年12月26日（周六）美西 PST 17:30–18:30，Michael Huo 主讲。Zoom 线上全程免费。">
   <main class="flex-grow pt-24 pb-16 bg-warm min-h-[85vh] relative z-10">
     <div class="container mx-auto px-6 max-w-[820px]">
       <article class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-primary/5 space-y-6">
@@ -15,7 +15,7 @@ import Footer from '../../../components/Footer.astro';
             确定性模型：判断在边缘，确定在核心
           </h1>
           <p class="text-base font-semibold text-accent mt-2">
-            NVIDIA Nemotron 3.5 Decision 刚刚发布，我们怎么用它守住执行边界
+            NVIDIA Nemotron 3.5 Decision 发布后的边界与实操
           </p>
           <p class="text-sm text-text-light mt-1">
             Deterministic Models: Judgment at the Edge, Certainty at the Core
@@ -49,12 +49,12 @@ import Footer from '../../../components/Footer.astro';
           <div class="p-5 rounded-2xl bg-primary/5 border border-primary/15 space-y-2 text-base">
             <h2 class="text-lg font-bold text-primary mb-1">🧭 本讲内容</h2>
             <ul class="list-disc pl-5 space-y-1.5">
-              <li>确定性模型到底是什么，和概率模型的真实边界在哪里</li>
-              <li><strong>NVIDIA Nemotron 3.5 Decision</strong>：8B 决策模型，输出固定选项概率，不生成文本</li>
-              <li><strong>Jev、Liquid d1、Perplexity Decider、Cloudflare Clef</strong> 等当前主要决策模型对比</li>
-              <li>智能体架构里怎么用这些模型做安全检查、工具路由和升级决策</li>
-              <li>代码层确定性门控怎么和概率决策模型配合：阈值、白名单、幂等、审计</li>
-              <li>实操要点：哪些步骤必须从智能体手里拿回来写成确定性规则</li>
+              <li>确定性模型是什么，和概率模型的真实边界在哪里</li>
+              <li><strong>Nemotron 3.5 Decision 发布后的关键事实</strong>：模型卡明确写明 Confidence 不是 calibrated probability of correctness；独立评测上的位置与校准偏差</li>
+              <li><strong>近十天更新</strong>：Jev 1.16、Perplexity Guardian 1 Decider、Gemini Decision 2、Drex Max v2.5 等</li>
+              <li><strong>Self Decision Distillation 论文要点</strong>：把 LLM 推理蒸馏成单次决策模型的做法与局限</li>
+              <li><strong>生产案例</strong>：LLM 负责理解与生成，代码负责所有必须正确的逻辑（金额、状态、权限、审计）</li>
+              <li><strong>智能体架构实操</strong>：决策模型做边缘判断，代码层做确定性门控（阈值、白名单、升级、fail-closed）</li>
             </ul>
             <p class="pt-2 font-semibold text-primary">不讲概念堆砌，只讲模型和执行边界怎么接上。</p>
           </div>
@@ -72,13 +72,13 @@ import Footer from '../../../components/Footer.astro';
                 <div class="font-semibold text-accent">Principal Engineer &amp; System Architect</div>
               </div>
             </div>
-            <p>28 年软件与 AI 平台经验；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友鉴（Alumni Signal）主编；北卡浙大校友会创会理事副会长；北美高校联盟北加州分会会长、AI 创业公益俱乐部主席。</p>
+            <p>28 年软件与 AI 平台经验；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友讯（Alumni Signal）主编；北卡浙大校友会创会理事副会长；北美高校联盟北加州分会会长、AI 创业公益俱乐部主席。</p>
           </div>
 
           <div class="p-5 rounded-2xl bg-primary/5 border border-primary/10 space-y-1 text-base">
             <h2 class="text-lg font-bold text-primary mb-1">🏛 主办与协办</h2>
             <p>• VI AI Foundation &amp; VI AI for Good Foundation</p>
-            <p>• Alumni Signal（校友鉴 · <a href="https://alumnisignal.com/events/2026-12-26-deterministic-models-judgment-edge-certainty-core/" target="_blank" rel="noopener noreferrer" class="text-accent underline">alumnisignal.com</a>）</p>
+            <p>• Alumni Signal（校友讯 · <a href="https://alumnisignal.org/events/2026-12-26-deterministic-models-judgment-edge-certainty-core/" target="_blank" rel="noopener noreferrer" class="text-accent underline">alumnisignal.org</a>）</p>
             <p>• Zhejiang University Alumni Association of North Carolina &amp; Sister Alumni Associations</p>
             <p>• NACUAA NorCal Chapter &amp; Sister Chapters</p>
             <p>• NACUAA AI Venture and Impact Club</p>
