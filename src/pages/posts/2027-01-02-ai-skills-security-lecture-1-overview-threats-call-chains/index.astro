@@ -1,0 +1,82 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Footer from '../../../components/Footer.astro';
+---
+
+<Layout title="Skills 是什么，风险从哪一层开始 - ZJUAANC AI" description="【AI Skills 安全系列】第 1 讲：综述、威胁入口与调用链。2027年1月2日（周六）美西 PST 17:30–18:30｜美东 EST 20:30–21:30｜北京时间 1月3日 09:30–10:30，Michael Huo 主讲。Zoom 线上全程免费。">
+  <main class="flex-grow pt-24 pb-16 bg-warm min-h-[85vh] relative z-10">
+    <div class="container mx-auto px-6 max-w-[820px]">
+      <article class="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-primary/5 space-y-6">
+        <header class="border-b border-primary/10 pb-4">
+          <div class="text-xs font-semibold text-text-light/70 uppercase tracking-wider mb-2">
+            2027年1月2日（周六） · <span class="text-accent">AI Skills 安全系列 · 第 1 讲 · 免费线上讲座</span>
+          </div>
+          <h1 class="text-2xl md:text-3xl font-extrabold text-primary leading-tight">
+            Skills 是什么，风险从哪一层开始
+          </h1>
+          <p class="text-base font-semibold text-accent mt-2">
+            综述、威胁入口与调用链
+          </p>
+          <p class="text-sm text-text-light mt-1">
+            AI Skills Security Series · Lecture 1 — What Skills Are, and Where the Risk Begins (Overview, Threat Entry Points, and Call Chains)
+          </p>
+        </header>
+
+        <div class="text-text-dark text-base md:text-lg leading-relaxed space-y-5">
+          <div class="p-5 rounded-2xl bg-primary/5 border border-primary/15 space-y-1.5 text-base">
+            <h2 class="text-lg font-bold text-primary mb-1">📅 时间与报名入会 / Date, Time &amp; Access</h2>
+            <p><strong>日期 / Date：</strong>2027年1月2日（周六） / Saturday, January 2, 2027</p>
+            <p><strong>美西（PST）：</strong>17:30 – 18:30 ｜ <strong>美东（EST）：</strong>20:30 – 21:30</p>
+            <p><strong>北京时间（CST）：</strong>2027年1月3日（周日）09:30 – 10:30</p>
+            <p><strong>形式 / Format：</strong>线上 Zoom（全程免费，欢迎转发 / Free and open. Feel free to share.）</p>
+            <p><strong>Luma 报名 / Register：</strong><a href="https://luma.com/i2jlvadz" target="_blank" rel="noopener noreferrer" class="text-accent underline font-semibold">https://luma.com/i2jlvadz</a></p>
+            <p><strong>Zoom 入会：</strong><a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="text-accent underline break-all">https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1</a></p>
+            <p><strong>Meeting ID：</strong>919 7036 1097 ｜ <strong>Passcode：</strong>18970521</p>
+            <div class="pt-3 flex flex-wrap gap-2.5">
+              <a href="https://luma.com/i2jlvadz" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-primary hover:bg-primary/90 text-white font-bold text-xs sm:text-sm transition-colors">
+                Luma 免费报名 / Register
+              </a>
+              <a href="https://zoom.us/j/91970361097?pwd=Ik8ab1Y1ZCo1gnXa0D36J3psiLBCe6.1" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs sm:text-sm transition-colors">
+                进入 Zoom 会议 / Join Zoom
+              </a>
+              <a href="https://www.youtube.com/playlist?list=PLG4UUYcE6oTs" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-white hover:bg-primary/5 text-primary border border-primary/20 font-bold text-xs sm:text-sm transition-colors">
+                系列往期回放 / Playlist
+              </a>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-primary/5 border border-primary/15 space-y-3 text-base">
+            <h2 class="text-lg font-bold text-primary mb-1">🧭 本讲内容 / This Lecture</h2>
+            <ul class="list-disc pl-5 space-y-1.5">
+              <li><strong>Skills 定义与平台现状综述</strong> — Definition of Skills and platform landscape</li>
+              <li><strong>能力模型：模型提议 vs 运行时执行</strong> — Capability model: model proposes vs runtime executes</li>
+              <li><strong>风险入口与调用链威胁</strong> — Risk entry points and call-chain threats</li>
+              <li><strong>真实案例简述与系列地图</strong> — Brief real cases and series roadmap</li>
+            </ul>
+            <p class="pt-2 font-semibold text-primary">全程免费，欢迎转发。 / Free and open. Feel free to share.</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-primary/5 border border-primary/10 space-y-2 text-sm">
+            <div class="flex items-center gap-3">
+              <img src="/images/2026-12-11-michael-huo.jpg" alt="霍明旭 (Michael Huo)" class="w-14 h-14 rounded-full object-cover border-2 border-primary/30" />
+              <div>
+                <div class="font-bold text-primary text-base">霍明旭 (Michael Huo)</div>
+                <div class="font-semibold text-accent">Principal Engineer &amp; System Architect</div>
+              </div>
+            </div>
+            <p>28 年软件与 AI 平台架构经验；VI AI Foundation &amp; VI AI for Good Foundation 主席；校友讯（Alumni Signal）主编；北卡浙大校友会创会理事副会长。</p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-primary/5 border border-primary/10 space-y-1 text-base">
+            <h2 class="text-lg font-bold text-primary mb-1">🏛 主办与协办 / Co-Hosted By</h2>
+            <p>• VI AI Foundation &amp; VI AI for Good Foundation（<a href="https://viaiforgood.org/zh-CN/posts/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/" target="_blank" rel="noopener noreferrer" class="text-accent underline">viaiforgood.org</a>）</p>
+            <p>• Alumni Signal（校友讯 · <a href="https://alumnisignal.org/events/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/" target="_blank" rel="noopener noreferrer" class="text-accent underline">alumnisignal.org</a>）</p>
+            <p>• Zhejiang University Alumni Association of North Carolina（北卡浙大校友会 · <a href="https://zjuaanc.org/posts/2027-01-02-ai-skills-security-lecture-1-overview-threats-call-chains/" target="_blank" rel="noopener noreferrer" class="text-accent underline">zjuaanc.org</a>）</p>
+            <p>• AI Venture &amp; Impact Club（AI 创业公益俱乐部 · <a href="https://club.weiai.ai/" target="_blank" rel="noopener noreferrer" class="text-accent underline">club.weiai.ai</a>）</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+  <Footer />
+</Layout>
